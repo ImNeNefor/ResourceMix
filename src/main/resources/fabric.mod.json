@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "resourcemix",
+  "version": "1.3.1",
+  "name": "Resource Mix",
+  "description": "Соберите свой ресурспак из любимых текстур. По умолчанию K. Настройка в управлении.",
+  "authors": [
+    "Resource Mix"
+  ],
+  "environment": "client",
+  "icon": "assets/resourcemix/icon.png",
+  "entrypoints": {
+    "client": [
+      "studio.resourcemix.ResourceMix"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  },
+  "mixins": [
+    "resourcemix.mixins.json"
+  ]
+}
